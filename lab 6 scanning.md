@@ -8,7 +8,7 @@ Question 1: Analyse packet1.pcap and find the flag
 
 <img width="1918" height="975" alt="image" src="https://github.com/user-attachments/assets/20c7ed57-1e1d-490c-bdbb-2f359eb3abd5" />
 
-<img width="1918" height="970" alt="image" src="https://github.com/user-attachments/assets/167997fd-142c-4871-b65d-892f7cb5a62f" />
+<img width="1048" height="385" alt="image" src="https://github.com/user-attachments/assets/d50b7d26-dd77-4997-b665-b1452effce9c" />
 
 <img width="1915" height="1025" alt="image" src="https://github.com/user-attachments/assets/a4d4a9ec-c730-44ee-8b34-c4b6a7215281" />
 
