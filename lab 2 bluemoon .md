@@ -1,8 +1,8 @@
 # Lab Report: Vulnerability Analysis (IKB 21403)
 
 **ASMA AMIERA BINTI MOHAMAD HAFEDZ 52215125506- Lab 2 : Bluemoon**
-**LAB : L01-B01**
 
+**LAB : L01-B01**
 
 ---
 PENTEST TESTING METHADOLOGY 
