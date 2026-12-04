@@ -1,6 +1,8 @@
 # Lab Report: Vulnerability Analysis (IKB 21403)
 
-**ASMA AMIERA BINTI MOHAMAD HAFEDZ - 52215125506 LAB 5 TryHackMe Just a VPN Login Walkthrough**
+**ASMA AMIERA BINTI MOHAMAD HAFEDZ 52215125506 - LAB 5 TryHackMe Just a VPN Login Walkthrough**
+
+**LAB L01-B01**
 
 ---
 1. Target Information 
