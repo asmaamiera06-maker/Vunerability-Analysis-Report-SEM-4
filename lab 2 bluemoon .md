@@ -102,7 +102,7 @@ Now we can proceed to find the last flag.
 
 CLEAR TRACKS
 
-delete or clear all the logsn and history.
+delete or clear all the login and history.
 
 
 
