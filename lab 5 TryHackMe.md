@@ -1,4 +1,4 @@
-# Report Lab 5 TryHackMe report -Just a VPN Login
+# Lab Report: Vulnerability Analysis
 
 **ASMA AMIERA BINTI MOHAMAD HAFEDZ - 52215125506**
 
