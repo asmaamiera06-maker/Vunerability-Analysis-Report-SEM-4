@@ -8,7 +8,7 @@ Question 1: Analyse packet1.pcap and find the flag
 
 <img width="1918" height="975" alt="image" src="https://github.com/user-attachments/assets/20c7ed57-1e1d-490c-bdbb-2f359eb3abd5" />
 
-<img width="1048" height="385" alt="image" src="https://github.com/user-attachments/assets/d50b7d26-dd77-4997-b665-b1452effce9c" />
+<img width="1918" height="970" alt="image" src="https://github.com/user-attachments/assets/e45ad40d-d99e-40e7-8b36-198c1cd3e335" />
 
 <img width="1915" height="1025" alt="image" src="https://github.com/user-attachments/assets/a4d4a9ec-c730-44ee-8b34-c4b6a7215281" />
 
@@ -24,7 +24,7 @@ Question 2 : Analyse packet2.pcap
 
 ![Stream Filtering](https://github.com/user-attachments/assets/ce42ebc9-5fb4-41d7-9e34-b68bb569b737)
 
-![Tic-Tac-Toe Symbols](https://github.com/user-attachments/assets/7b1777b8-cd3d-48d2-9e3c-8e3e0dbecd54)
+<img width="1048" height="385" alt="image" src="https://github.com/user-attachments/assets/3ec5006d-0009-44ef-9a64-2888bf0b75cc" />
 
 ![Tic-Tac-Toe Code Reference](https://github.com/user-attachments/assets/9cf7d059-4c74-4503-a9f7-b9bf7df6a9d7)
 
